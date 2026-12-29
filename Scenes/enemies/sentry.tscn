@@ -131,6 +131,7 @@ bones/0/enabled = true
 bones/0/position = Vector3(-1.04271045e-08, -1.1576795e-08, 0)
 bones/0/rotation = Quaternion(0, 0, 0, 1)
 bones/0/scale = Vector3(1, 1, 1)
+bones/0/skin_scale = Vector3(1, 1, 1)
 bones/1/name = "Bone.001"
 bones/1/parent = 0
 bones/1/rest = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.435006e-09, 0.49999994, 0)
@@ -138,6 +139,7 @@ bones/1/enabled = true
 bones/1/position = Vector3(-9.435006e-09, 0.49999994, 0)
 bones/1/rotation = Quaternion(0, 0, 0, 1)
 bones/1/scale = Vector3(1, 1, 1)
+bones/1/skin_scale = Vector3(1, 1, 1)
 
 [node name="Armature_001" type="Node3D" parent="." unique_id=684193938]
 transform = Transform3D(-1.2694758, -1.109811e-07, 0, 1.109811e-07, -1.2694758, 0, 0, 0, 1.2694758, 0.27085254, -0.58417594, -0.7975148)
@@ -150,6 +152,7 @@ bones/0/enabled = true
 bones/0/position = Vector3(4.4740567e-09, 1.1149993e-08, 0)
 bones/0/rotation = Quaternion(0, 0, 0, 1)
 bones/0/scale = Vector3(1, 1, 1)
+bones/0/skin_scale = Vector3(1, 1, 1)
 bones/1/name = "Bone.001"
 bones/1/parent = 0
 bones/1/rest = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.4661555e-09, 0.49999994, 0)
@@ -157,6 +160,7 @@ bones/1/enabled = true
 bones/1/position = Vector3(5.4661555e-09, 0.49999994, 0)
 bones/1/rotation = Quaternion(0, 0, 0, 1)
 bones/1/scale = Vector3(1, 1, 1)
+bones/1/skin_scale = Vector3(1, 1, 1)
 
 [node name="Armature_002" type="Node3D" parent="." unique_id=1703956259]
 transform = Transform3D(-1.2694758, -1.109811e-07, 0, 1.109811e-07, -1.2694758, 0, 0, 0, 1.2694758, -0.02626121, -0.58417594, -1.2428167)
@@ -169,6 +173,7 @@ bones/0/enabled = true
 bones/0/position = Vector3(-2.976524e-09, 1.8084849e-09, 0)
 bones/0/rotation = Quaternion(0, 0, 0, 1)
 bones/0/scale = Vector3(1, 1, 1)
+bones/0/skin_scale = Vector3(1, 1, 1)
 bones/1/name = "Bone.001"
 bones/1/parent = 0
 bones/1/rest = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.984425e-09, 0.49999994, 0)
@@ -176,6 +181,7 @@ bones/1/enabled = true
 bones/1/position = Vector3(-1.984425e-09, 0.49999994, 0)
 bones/1/rotation = Quaternion(0, 0, 0, 1)
 bones/1/scale = Vector3(1, 1, 1)
+bones/1/skin_scale = Vector3(1, 1, 1)
 
 [node name="Armature_003" type="Node3D" parent="." unique_id=491357595]
 transform = Transform3D(-0.1918962, -1.6776099e-08, 0, 1.6776099e-08, -0.1918962, 0, 0, 0, 0.1918962, 0.0051078796, -0.20294692, -10.064155)
@@ -188,6 +194,7 @@ bones/0/enabled = true
 bones/0/position = Vector3(-1.1875727e-09, -9.5111844e-08, -3.530505e-06)
 bones/0/rotation = Quaternion(0, -2.952993e-22, 0, 1)
 bones/0/scale = Vector3(1, 1, 1)
+bones/0/skin_scale = Vector3(1, 1, 1)
 
 [node name="Cube_003" type="MeshInstance3D" parent="." unique_id=1080470085]
 transform = Transform3D(0.1632576, 0, 0, 0, 0.1632576, 0, 0, 0, 0.1632576, -0.00020371377, -0.18920086, -0.990695)
@@ -195,7 +202,7 @@ mesh = SubResource("ArrayMesh_34ete")
 skeleton = NodePath("")
 
 [node name="RayCast3D" type="RayCast3D" parent="Cube_003" unique_id=1480826784]
-transform = Transform3D(28.05995, 0, 0, 0, -2.677449e-05, 29.646402, 0, -612.52893, -1.2958853e-06, 0.20510127, 1.2089831, 0)
+transform = Transform3D(28.059954, 0, 0, 0, -2.6774493e-05, 29.646406, 0, -612.529, -1.2958855e-06, 0.20510128, 2.0639267, 0)
 collision_mask = 11
 
 [node name="muzzleflash" parent="Cube_003" unique_id=2038099024 instance=ExtResource("3_j7rpm")]

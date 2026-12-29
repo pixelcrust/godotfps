@@ -58,14 +58,13 @@ func _process(delta):
 		die()
 
 	if ray_cast_3d.is_colliding():
-		
 		var victim = ray_cast_3d.get_collider()
 		if  victim.is_in_group("group_player") == true:
 			on_player = true
 		else:
 			on_player = false
-			
 	aim(delta)
+	print_debug(timer_wait_till_attack.wait_time)
 	match state:
 
 		1:
@@ -78,7 +77,7 @@ func _process(delta):
 			else:
 				state = 1
 
-func aim(delta):
+func aim(_delta):
 	
 	gun.rotation.x = -aim_helper.rotation.x
 	gun.rotation.y = calculate_y_angle(player.head.global_position,gun.global_position)
